@@ -3,6 +3,18 @@ A passionate AI Engineer, Full Stack Developer, and Data Analyst from India.
 
 I enjoy building AI-powered applications, scalable web solutions, and data-driven projects that solve real-world problems. I'm continuously learning new technologies and contributing to open-source projects.
 
+🔭 Working on AI, Full Stack & Data Analytics projects.
+
+🤝 Open to Open Source & AI/ML collaborations.
+
+💡 Exploring LLMs, MLOps & Cloud Computing.
+
+🌱 Learning Deep Learning, GenAI & Data Engineering.
+
+💬 Ask me about Python, Java, React, Flask, SQL & Machine Learning.
+
+⚡ Turning ideas into intelligent AI solutions.
+
 📧 Email Me 👉 **abdulkashim444@gmail.com** for Collaboration, Projects, Open Source, Internships, or Anything Else. 😊😊
 
 ## 🌐 Socials:
