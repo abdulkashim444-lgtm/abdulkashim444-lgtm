@@ -1,5 +1,5 @@
 ## Hi 👋, I'm Abdul Kasim
-A passionate AI Engineer, Full Stack Developer, and Data Analyst from India.
+A passionate AI Engineer, Full Stack Developer from India.
 
 I enjoy building AI-powered applications, scalable web solutions, and data-driven projects that solve real-world problems. I'm continuously learning new technologies and contributing to open-source projects.
 
