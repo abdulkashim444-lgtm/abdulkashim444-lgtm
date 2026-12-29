@@ -24,7 +24,7 @@ Real-time video analytics: vehicle detection & tracking, directional counting, z
 ### [ClaimCheck-ML](https://github.com/abdulkashim444-lgtm/ClaimCheck-ML)
 Claim truthfulness classifier trained on the LIAR benchmark (12.8K PolitiFact-labelled claims): TF-IDF + Logistic Regression / LinearSVC, **macro-F1 0.43 vs 0.18 majority baseline** on the full official test split. Speaker-history features deliberately excluded — an ablation in the repo shows they inflate validation F1 0.458 → 0.603 (leakage).
 
-### [Multi-Agent Research Platform](https://github.com/abdulkashim444-lgtm/Multi-agent-research-platform) · [Live Demo](https://breiflyai.lovable.app/)
+### [Multi-Agent Research Platform](https://github.com/abdulkashim444-lgtm/Multi-agent-research-platform) · [Live Demo](https://multi-agent-research-platform-ten.vercel.app/)
 Multi-agent research assistant that plans, searches and synthesises cited briefs. TanStack Start + React 19.
 
 ### [OpsPilot](https://github.com/abdulkashim444-lgtm/Opspilot-ai-business-operations-agent)
