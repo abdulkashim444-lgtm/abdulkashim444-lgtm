@@ -27,7 +27,7 @@ Claim truthfulness classifier trained on the LIAR benchmark (12.8K PolitiFact-la
 ### [Multi-Agent Research Platform](https://github.com/abdulkashim444-lgtm/Multi-agent-research-platform) · [Live Demo](https://multi-agent-research-platform-ten.vercel.app/)
 Multi-agent research assistant that plans, searches and synthesises cited briefs. TanStack Start + React 19.
 
-### [OpsPilot](https://github.com/abdulkashim444-lgtm/Opspilot-ai-business-operations-agent)
+### [OpsPilot](https://github.com/abdulkashim444-lgtm/Opspilot-ai-business-operations-agent) · [Live Demo](https://opspilot-psi-seven.vercel.app/)
 AI business-operations agent for workflow automation — my strongest FDE-style project: client problem → configured agent → measurable outcome.
 
 ### [SanaCore AI](https://github.com/abdulkashim444-lgtm/SanaCore-AI) · [Live Demo](https://sanacore-ai.vercel.app)
